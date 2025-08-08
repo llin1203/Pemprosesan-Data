@@ -1,0 +1,14 @@
+# Menjalankan skrip
+py main.py
+
+# Menjalankan unit test pada folder tests 
+pytest 
+
+# Menjalankan test coverage pada folder tests
+coverage run -m pytest 
+coverage report -m 
+
+# Url Google Sheets:
+https://docs.google.com/spreadsheets/d/1QD8ugRL7mWNf0G463X2jnEyaCPxFb24uoOF4lvMWfxM/edit?usp=sharing
+
+by Paulina Hambali - MC009D5X2419
